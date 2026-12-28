@@ -122,4 +122,11 @@ I specialize in designing and developing business-focused solutions that improve
   <a href="https://suryark88.github.io/"><img src="./logos/github.png" width="45" height="45" alt="GitHub" title="GitHub" /></a>
 </p>
 
+<h2>🌐 Website</h2>
+
+<p align="left">
+  <a href="https://unar.world/" target="_blank">
+    <img src="https://unar.world/favicon.ico" width="60" height="60" alt="UNAR" title="Visit UNAR" />
+  </a>
+</p>
 
