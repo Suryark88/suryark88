@@ -1,134 +1,49 @@
-
 <div align="center">
 
-<h1>👋 Hi, I'm Surya Kumar</h1>
+<img src="https://suryark88.github.io/profile-preview.jpg" width="150" alt="Surya Ram Kumar" />
 
-<h3>AI Developer | Automation Engineer | IT Service Delivery Leader</h3>
+# Surya Ram Kumar
 
-<p>
+### Microsoft 365 & Power Platform Automation Consultant
+**Copilot Studio Agents · MCP Agent Workflows · Grounded RAG Assistants · Power Automate · Power Apps · SharePoint · Power BI**
 
-</p>
+Bengaluru, India · Working remotely worldwide
 
-<p>
-<b>13+ Years of IT Experience</b> &nbsp; | &nbsp;
-<b>AI & Automation</b> &nbsp; | &nbsp;
-<b>Enterprise Platforms</b>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-suryark88.github.io-7168d9)](https://suryark88.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/suryanagarajan/)
+[![UNAR](https://img.shields.io/badge/UNAR-unar.world-2563eb)](https://unar.world)
 
 </div>
 
 ---
 
-<h2>About Me</h2>
+## What I build for clients
 
-<p>
-IT professional with <b>13+ years of experience</b> in IT Service Delivery, AI Development, Automation, and Enterprise Platforms.
-</p>
+- **Copilot Studio agents** (5 years) — internal helpdesk, policy, onboarding and document-lookup assistants grounded in approved knowledge, with ticket creation and human handoff.
+- **MCP-connected agent workflows** — agents that search records, triage queues and update systems through Model Context Protocol tools, with least-privilege access, approval gates and audit.
+- **Grounded LLM/RAG assistants** — answers from your documents with inline citations, freshness checks, permission-aware retrieval and evaluation before launch.
+- **Power Platform automation** — Power Automate approvals (8 years), Power Apps (8 years), SharePoint trackers (9 years) and Power BI SLA/customer-success dashboards (3 years).
 
-<p>
-I specialize in designing and developing business-focused solutions that improve operational efficiency, reporting accuracy, customer experience, and enterprise productivity.
-</p>
+Backed by **13+ years** across SaaS service delivery, customer success, enterprise operations and automation — including leadership of a customer portfolio of approximately **$15M**, **90% retention** and **60% automation efficiency improvement**.
 
-<h2>What I Do</h2>
+## Featured agents & tools
 
-<ul>
-<li>Design and develop AI assistants and intelligent workflows.</li>
-<li>Automate IT operations, patch management, reporting, and compliance.</li>
-<li>Manage NOC / Helpdesk service delivery and customer success.</li>
-<li>Develop enterprise applications using Salesforce and Microsoft Power Platform.</li>
-<li>Build AI-powered tools and integrations that simplify complex business processes.</li>
-</ul>
+| Project | What it shows |
+|---|---|
+| **[UNAR](https://unar.world)** | Flagship: free, evidence-first research & learning agent platform — lead papers, related websites, researcher contacts and images per answer, across 51 subjects |
+| **[Copilot, MCP & RAG Agent Blueprints](https://github.com/Suryark88/copilot-mcp-rag-agent-blueprints)** | Client-ready designs for Copilot agents, MCP tools, grounded RAG and agent evaluation/guardrails |
+| **[Power Platform Automation Toolkit](https://github.com/Suryark88/power-platform-automation-toolkit)** | Approval workflows, SharePoint trackers, SLA dashboards, M365 automation audit + reusable templates |
+| **[Portfolio](https://suryark88.github.io/)** | Services, process, experience and proof points |
 
----
+## How I work
 
-<h2>Tech Stack</h2>
+**Audit → Design → Build → Test → Handover.** Fixed-scope milestones, least-privilege access in your tenant, test data first, evaluation/edge-case testing, runbook and training at handover. Sanitised demos only — no client data, ever.
 
-<h3>Programming & Development</h3>
+## Tech stack
 
-<p align="left">
-<img src="logos/python.svg" width="48" height="48" alt="Python" title="Python" />
-&nbsp;&nbsp;
-<img src="./logos/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
-&nbsp;&nbsp;
-<img src="./logos/html5.svg" width="48" height="48" alt="HTML5" title="HTML5" />
-&nbsp;&nbsp;
-<img src="./logos/css3.svg" width="48" height="48" alt="CSS3" title="CSS3" />
-</p>
+`Copilot Studio` · `MCP` · `LLM / RAG` · `Power Automate` · `Power Apps` · `SharePoint` · `Power BI` · `Microsoft 365` · `Teams` · `Outlook` · `ServiceNow` · `Salesforce` · `Azure` · `Snowflake`
 
-<h3>Salesforce Development</h3>
+## Hire me
 
-<p align="left">
-<img src="./logos/salesforce.svg" width="52" height="52" alt="Salesforce" title="Salesforce" />
-&nbsp;&nbsp;
-<img src="./logos/soql.png" width="52" height="52" alt="SOQL" title="SOQL" />
-&nbsp;&nbsp;
-<img src="./logos/lwc.png" width="52" height="52" alt="Lightning Web Components" title="LWC" />
-&nbsp;&nbsp;
-<img src="./logos/flow.png" width="52" height="52" alt="Salesforce Flow" title="Salesforce Flow" />
-</p>
-
-<h3>Microsoft Power Platform</h3>
-
-<p align="left">
-<img src="./logos/powerapp.jpg" width="52" height="52" alt="Power Apps" title="Power Apps" />
-&nbsp;&nbsp;
-<img src="./logos/powerautomate.webp" width="52" height="52" alt="Power Automate" title="Power Automate" />
-&nbsp;&nbsp;
-<img src="./logos/powerbi.webp" width="52" height="52" alt="Power BI" title="Power BI" />
-&nbsp;&nbsp;
-<img src="./logos/sharepoint.webp" width="52" height="52" alt="SharePoint" title="SharePoint" />
-&nbsp;&nbsp;
-<img src="./logos/copilotstudio.png" width="52" height="52" alt="Microsoft Copilot Studio" title="Copilot Studio" />
-</p>
-
-<h3>AI & Automation</h3>
-
-<p align="left">
-<img src="./logos/openai.png" width="52" height="52" alt="OpenAI" title="OpenAI" />
-&nbsp;&nbsp;
-<img src="./logos/anthropic.png" width="52" height="52" alt="Anthropic" title="Anthropic" />
-<img src="./logos/agenticai.png" width="52" height="52" alt="AI" title="AI" />
-<img src="./logos/mcp.webp" width="52" height="52" alt="MCP" title="MCP" />
-</p>
-
-
-<h3>Databases & Cloud</h3>
-
-<p align="left">
-<img src="./logos/sql.jpg" width="52" height="52" alt="SQL Server" title="SQL Server" />
-&nbsp;&nbsp;
-<img src="./logos/snowflake.jpg" width="52" height="52" alt="Snowflake" title="Snowflake" />
-&nbsp;&nbsp;
-<img src="./logos/azure.jpg" width="52" height="52" alt="Microsoft Azure" title="Microsoft Azure" />
-</p>
-
-<h3>Tools & DevOps</h3>
-
-<p align="left">
-<img src="./logos/vbcode.jpg" width="52" height="52" alt="Visual Studio Code" title="VS Code" />
-&nbsp;&nbsp;
-<img src="./logos/servicenow.jpg" width="52" height="52" alt="ServiceNow" title="ServiceNow" />
-</p>
-
----
-
-
-
-
-<h2>🔗 Let's Connect</h2>
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/suryanagarajan/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="45" height="45" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://suryark88.github.io/"><img src="./logos/github.png" width="45" height="45" alt="GitHub" title="GitHub" /></a>
-</p>
-
-## 🌐 Website
-
-<p align="left">
-  <a href="https://unar.world/" target="_blank">
-    <img src="https://raw.githubusercontent.com/Suryark88/Suryark88.github.io/main/Glossy%20Blue-White%20Orb%20Icon.png"
-         width="90"
-         alt="UNAR Logo"
-         title="Visit UNAR" />
-  </a>
-</p>
+- **LinkedIn (hire/contact):** https://www.linkedin.com/in/suryanagarajan/
+- **Portfolio:** https://suryark88.github.io/
